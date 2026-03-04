@@ -1,0 +1,17 @@
+# ninja log v7
+13	142	7932417181597616	PlotLib/PlotLib_autogen/timestamp	d4ddc8c95dc7ba50
+13	142	7932417181597616	PlotLib/PlotLib_autogen/mocs_compilation.cpp	d4ddc8c95dc7ba50
+13	142	7932417181597616	C:/CPP/plots/build/PlotLib/PlotLib_autogen/timestamp	d4ddc8c95dc7ba50
+13	142	7932417181597616	C:/CPP/plots/build/PlotLib/PlotLib_autogen/mocs_compilation.cpp	d4ddc8c95dc7ba50
+335	1269	7932346501972523	PlotLib/CMakeFiles/PlotLib.dir/SplineMath.cpp.obj	a54255e8466db814
+10	2273	7932397080426040	PlotLib/CMakeFiles/PlotLib.dir/PlotLib_autogen/mocs_compilation.cpp.obj	419e4fb62bbfd41d
+11	2575	7932419026335284	PlotLib/CMakeFiles/PlotLib.dir/PlotWidget.cpp.obj	649c048d6f557bae
+2576	2627	7932419051990485	PlotLib/PlotLib.lib	10ad43b6a4183d3b
+2627	2677	7932419052490469	PlotTest/PlotTest_autogen/timestamp	565948fb0db3655c
+2627	2677	7932419052490469	PlotTest/PlotTest_autogen/mocs_compilation.cpp	565948fb0db3655c
+2627	2677	7932419052490469	C:/CPP/plots/build/PlotTest/PlotTest_autogen/timestamp	565948fb0db3655c
+2627	2677	7932419052490469	C:/CPP/plots/build/PlotTest/PlotTest_autogen/mocs_compilation.cpp	565948fb0db3655c
+2956	2988	7932346528184959	PlotTest/CMakeFiles/PlotTest.dir/PlotTest_autogen/mocs_compilation.cpp.obj	f1ad52e06b50c54f
+2677	5032	7932419052990464	PlotTest/CMakeFiles/PlotTest.dir/main.cpp.obj	a7f41f8e0cb70a2c
+5032	5216	7932419076543738	PlotTest/PlotTest.exe	4a621db3593cf7bb
+9	147	7932363515014095	CMakeFiles/install.util	b303fb05cfd2815

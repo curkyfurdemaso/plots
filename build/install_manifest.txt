@@ -1,0 +1,5 @@
+C:/CPP/plots/build/install/lib/PlotLib.lib
+C:/CPP/plots/build/install/include/PlotWidget.h
+C:/CPP/plots/build/install/include/SplineMath.h
+C:/CPP/plots/build/install/include/PlotData.h
+C:/CPP/plots/build/install/bin/PlotTest.exe

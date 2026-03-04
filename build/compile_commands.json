@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/CPP/plots/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1434~1.319\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:\\CPP\\plots\\build\\PlotLib\\PlotLib_autogen\\include -IC:\\CPP\\plots\\PlotLib -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtCore -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include -external:IC:\\Qt\\6.9.0\\msvc2022_64\\mkspecs\\win32-msvc -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtGui -external:IC:\\VulkanSDK\\1.3.261.1\\Include -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtWidgets -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtOpenGL -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtOpenGLWidgets -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD -Zc:__cplusplus -permissive- -utf-8 /FoPlotLib\\CMakeFiles\\PlotLib.dir\\PlotLib_autogen\\mocs_compilation.cpp.obj /FdTARGET_COMPILE_PDB /FS -c C:\\CPP\\plots\\build\\PlotLib\\PlotLib_autogen\\mocs_compilation.cpp",
+  "file": "C:\\CPP\\plots\\build\\PlotLib\\PlotLib_autogen\\mocs_compilation.cpp",
+  "output": "PlotLib\\CMakeFiles\\PlotLib.dir\\PlotLib_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/CPP/plots/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1434~1.319\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:\\CPP\\plots\\build\\PlotLib\\PlotLib_autogen\\include -IC:\\CPP\\plots\\PlotLib -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtCore -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include -external:IC:\\Qt\\6.9.0\\msvc2022_64\\mkspecs\\win32-msvc -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtGui -external:IC:\\VulkanSDK\\1.3.261.1\\Include -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtWidgets -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtOpenGL -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtOpenGLWidgets -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD -Zc:__cplusplus -permissive- -utf-8 /FoPlotLib\\CMakeFiles\\PlotLib.dir\\PlotWidget.cpp.obj /FdTARGET_COMPILE_PDB /FS -c C:\\CPP\\plots\\PlotLib\\PlotWidget.cpp",
+  "file": "C:\\CPP\\plots\\PlotLib\\PlotWidget.cpp",
+  "output": "PlotLib\\CMakeFiles\\PlotLib.dir\\PlotWidget.cpp.obj"
+},
+{
+  "directory": "C:/CPP/plots/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1434~1.319\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:\\CPP\\plots\\build\\PlotLib\\PlotLib_autogen\\include -IC:\\CPP\\plots\\PlotLib -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtCore -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include -external:IC:\\Qt\\6.9.0\\msvc2022_64\\mkspecs\\win32-msvc -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtGui -external:IC:\\VulkanSDK\\1.3.261.1\\Include -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtWidgets -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtOpenGL -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtOpenGLWidgets -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD -Zc:__cplusplus -permissive- -utf-8 /FoPlotLib\\CMakeFiles\\PlotLib.dir\\SplineMath.cpp.obj /FdTARGET_COMPILE_PDB /FS -c C:\\CPP\\plots\\PlotLib\\SplineMath.cpp",
+  "file": "C:\\CPP\\plots\\PlotLib\\SplineMath.cpp",
+  "output": "PlotLib\\CMakeFiles\\PlotLib.dir\\SplineMath.cpp.obj"
+},
+{
+  "directory": "C:/CPP/plots/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1434~1.319\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:\\CPP\\plots\\build\\PlotTest\\PlotTest_autogen\\include -IC:\\CPP\\plots\\PlotLib -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtCore -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include -external:IC:\\Qt\\6.9.0\\msvc2022_64\\mkspecs\\win32-msvc -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtGui -external:IC:\\VulkanSDK\\1.3.261.1\\Include -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtWidgets -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtOpenGL -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtOpenGLWidgets -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD -Zc:__cplusplus -permissive- -utf-8 /FoPlotTest\\CMakeFiles\\PlotTest.dir\\PlotTest_autogen\\mocs_compilation.cpp.obj /FdTARGET_COMPILE_PDB /FS -c C:\\CPP\\plots\\build\\PlotTest\\PlotTest_autogen\\mocs_compilation.cpp",
+  "file": "C:\\CPP\\plots\\build\\PlotTest\\PlotTest_autogen\\mocs_compilation.cpp",
+  "output": "PlotTest\\CMakeFiles\\PlotTest.dir\\PlotTest_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/CPP/plots/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1434~1.319\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:\\CPP\\plots\\build\\PlotTest\\PlotTest_autogen\\include -IC:\\CPP\\plots\\PlotLib -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtCore -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include -external:IC:\\Qt\\6.9.0\\msvc2022_64\\mkspecs\\win32-msvc -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtGui -external:IC:\\VulkanSDK\\1.3.261.1\\Include -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtWidgets -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtOpenGL -external:IC:\\Qt\\6.9.0\\msvc2022_64\\include\\QtOpenGLWidgets -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD -Zc:__cplusplus -permissive- -utf-8 /FoPlotTest\\CMakeFiles\\PlotTest.dir\\main.cpp.obj /FdTARGET_COMPILE_PDB /FS -c C:\\CPP\\plots\\PlotTest\\main.cpp",
+  "file": "C:\\CPP\\plots\\PlotTest\\main.cpp",
+  "output": "PlotTest\\CMakeFiles\\PlotTest.dir\\main.cpp.obj"
+}
+]
